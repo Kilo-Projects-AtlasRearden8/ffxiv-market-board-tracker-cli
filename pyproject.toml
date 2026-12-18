@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ffxiv-market-board-tracker"
+version = "0.1.0"
+description = "Local-first CLI for FFXIV crafters to find profitable crafts using market board prices"
+requires-python = ">=3.9"
+authors = [{ name = "Asdale Dynamics, LLC" }]
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.scripts]
+ffxiv-tracker = "ffxiv_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ffxiv_tracker*"]

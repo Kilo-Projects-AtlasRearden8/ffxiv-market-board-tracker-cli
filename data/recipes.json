@@ -1,0 +1,47 @@
+{
+  "recipes": [
+    {
+      "name": "Grade 1 Strength Materia",
+      "result_item_id": 12345,
+      "materials": [
+        {"item_id": 1001, "name": "Wind Shard", "quantity": 4},
+        {"item_id": 1002, "name": "Fire Shard", "quantity": 4},
+        {"item_id": 2001, "name": "Notorious Component", "quantity": 1}
+      ]
+    },
+    {
+      "name": "Grade 1 Dexterity Materia",
+      "result_item_id": 12346,
+      "materials": [
+        {"item_id": 1001, "name": "Wind Shard", "quantity": 4},
+        {"item_id": 1003, "name": "Lightning Shard", "quantity": 4},
+        {"item_id": 2002, "name": "Mysterious Component", "quantity": 1}
+      ]
+    },
+    {
+      "name": "Grade 1 Vitality Materia",
+      "result_item_id": 12347,
+      "materials": [
+        {"item_id": 1002, "name": "Fire Shard", "quantity": 4},
+        {"item_id": 1004, "name": "Earth Shard", "quantity": 4},
+        {"item_id": 2003, "name": "Peculiar Component", "quantity": 1}
+      ]
+    },
+    {
+      "name": "Iron Ingot",
+      "result_item_id": 12348,
+      "materials": [
+        {"item_id": 3001, "name": "Iron Ore", "quantity": 4},
+        {"item_id": 1003, "name": "Fire Crystal", "quantity": 2}
+      ]
+    },
+    {
+      "name": "Mythril Ingot",
+      "result_item_id": 12349,
+      "materials": [
+        {"item_id": 3002, "name": "Mythril Ore", "quantity": 4},
+        {"item_id": 1005, "name": "Fire Cluster", "quantity": 3}
+      ]
+    }
+  ]
+}
